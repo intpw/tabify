@@ -1,0 +1,16 @@
+# Tabify dependencies. Use Python 3.11 or 3.12 (numba has no 3.13/3.14 build).
+#
+# basic-pitch is installed separately, without its dependency metadata, so
+# pip skips its outdated TensorFlow pin. It runs on the ONNX runtime instead:
+#
+#     pip install -r requirements.txt
+#     pip install --no-deps basic-pitch==0.4.0
+#
+Flask>=3.0
+yt-dlp
+onnxruntime
+librosa>=0.10
+scikit-learn
+resampy
+mir_eval
+pretty_midi
